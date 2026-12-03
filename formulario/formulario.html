@@ -1,31 +1,49 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Ligação ao ficheiro do css-->
+
+    <title>Login · BusCheck</title>
+
     <link rel="stylesheet" href="css/style.css">
-    <title>Formulário</title>
 </head>
 <body>
-    <!-- Criação do form -->
-    <form action="" method="POST">
-        <!-- Criação do container para agrupar os elementos-->
+
+    <form action="../includes/login.php" method="POST">
+
         <div class="container">
+
             <h1>Login</h1>
-            <!-- Label para username -->
-            <label for="username">Username</label>
-            <!-- Input para username -->
-            <input type="text" id="username" required>  
+
+            <label for="username">Nome de Utilizador</label>
+
+            <input
+                type="text"
+                id="username"
+                name="username"
+                required
+            >
+
             <br>
-            <!-- Label para password-->
+
             <label for="password">Password</label>
-            <!-- Input para password-->
-            <input type="password" id="password" required>
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+                required
+            >
+
             <br>
-            <!-- Botão para enviar os dados-->
-            <button type="submit">Entrar</button> 
+
+            <button type="submit">Entrar</button>
+
         </div>
+
     </form>
+
 </body>
 </html>

@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicar ocorrência - BusCheck</title>
+</head>
+<body>
+
+    <h1>Publicar ocorrência</h1>
+
+    <form action="processar.php" method="POST">
+
+        <label for="nome">Nome:</label>
+        <input
+            type="text"
+            id="nome"
+            name="nome"
+            maxlength="100"
+            required
+        >
+
+        <br><br>
+
+        <label for="descricao">Descrição da ocorrência:</label>
+        <textarea
+            id="descricao"
+            name="descricao"
+            required
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">Publicar</button>
+
+    </form>
+
+    <a href="../index.html">Voltar ao início</a>
+
+</body>
+</html>
